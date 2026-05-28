@@ -14,7 +14,7 @@
     "@tsconfig/node18": "^18.2.4",
     "@tsconfig/vite-react": "^3.4.0",
     "@types/node": "^22.13.5",
-    "axios": "^1.7.9",
+    "axios": "^1.15.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.54.2",
